@@ -1,0 +1,7 @@
+title: Anahi-Ortega
+description: Technology Professional
+baseurl: ""
+url: "https://anahi-ortega.github.io"
+markdown: kramdown
+permalink: pretty
+exclude: ["node_modules/", "*.gemspec", "_site/", "Gemfile", "Gemfile.lock", "package.json", "README.md"]
